@@ -2,117 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Publications | Wei Chen Ng</title>
-<meta name="description" content="Publications and preprints by Wei Chen Ng.">
-<meta name="theme-color" content="#140e26">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23f6e60b' d='M0 0h32v22L22 32H0z'/%3E%3Cpath fill='none' stroke='%23140e26' stroke-width='3' d='M6 9l4 14 6-11 6 11 4-14'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Sometype+Mono:wght@400;600&family=Sora:wght@400;600&display=swap">
-<script>try{if(localStorage.theme==="light")document.documentElement.dataset.theme="light"}catch(e){}</script>
-<link rel="stylesheet" href="../style.css">
+<link rel="canonical" href="https://weichenng.github.io/#publications">
+<meta http-equiv="refresh" content="0; url=../#publications">
+<script>location.replace("../#publications");</script>
 </head>
 <body>
-<header class="top">
-  <div class="wrap">
-    <a class="home" href="../">Wei Chen Ng</a>
-    <nav aria-label="Main">
-      <a href="../#about">About</a>
-      <a href="../publications/" aria-current="page">Publications</a>
-      <a href="../experience/">Experience</a>
-      <a class="gh" href="https://github.com/WeiChenNg">GitHub</a>
-      <button id="theme" type="button" aria-label="Switch to light mode">
-        <svg class="sun" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
-        <svg class="moon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M20.5 14.6A9 9 0 0 1 9.4 3.5a9 9 0 1 0 11.1 11.1z" fill="currentColor"/></svg>
-      </button>
-    </nav>
-  </div>
-</header>
-
-<main class="page">
-<section id="papers">
-  <div class="wrap">
-    <div class="pubhead">
-      <h1>Publications</h1>
-      <div class="filter" role="group" aria-label="Filter publications">
-        <button type="button" data-filter="all" aria-pressed="true">All</button>
-        <button type="button" data-filter="first" aria-pressed="false">First author</button>
-      </div>
-    </div>
-    <article class="lead" data-first>
-      <div class="lead-text">
-        <h3>Predicting representations, modeling worlds, recovering causes: A critical review of JEPA, world models, and causal representation learning</h3>
-        <p class="by"><b>Wei Chen Ng</b>, Qiyi Xie, Yan Kang Lee, Wei Hown Tee, Hakim Qaid Abdullah Abdulrab, Tony Chang Soon Hii, Jian Ding Tan</p>
-        <p class="venue">Neurocomputing 708 (2027) 135279</p>
-        <p class="gist">“World model” names three different standards. A model good enough for prediction need not be good enough for control, and neither settles what happens under intervention. The review separates the three and turns each claim into a test.</p>
-        <div class="links">
-          <a class="btn" href="https://doi.org/10.1016/j.neucom.2026.135279">Published article</a>
-          <a class="btn" href="../papers/ng2027-neurocomputing-accepted-manuscript.pdf">Accepted manuscript (PDF)</a>
-          <a class="btn" href="https://doi.org/10.5281/zenodo.21822692">Search archive</a>
-          <button class="btn" id="bib" type="button">Copy BibTeX</button>
-        </div>
-        <small>Accepted manuscript: © 2026 Elsevier B.V. This manuscript version is made available under the <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0 license</a>. The final version is at <a href="https://doi.org/10.1016/j.neucom.2026.135279">doi.org/10.1016/j.neucom.2026.135279</a>.</small>
-      </div>
-      <figure>
-        <svg viewBox="0 0 400 300" role="img" aria-label="Diagram: prediction and control are incomparable standards; intervention sits above both.">
-          <path d="M34 14V262H390" fill="none" stroke="#7d6fa8" stroke-width="1.5"/>
-          <g fill="none" stroke-width="2">
-            <path d="M126 142L262 72" stroke="#8ff0cd"/>
-            <path d="M246 200L300 82" stroke="#f6e60b"/>
-            <path d="M126 168L190 206" stroke="#b8aed3" stroke-dasharray="5 5"/>
-          </g>
-          <path d="M46 134h116v28l-10 10H46z" fill="#140e26" stroke="#8ff0cd" stroke-width="2"/>
-          <path d="M184 200h100v28l-10 10h-90z" fill="#140e26" stroke="#f6e60b" stroke-width="2"/>
-          <path d="M242 40h142v28l-10 10H242z" fill="#ff4180"/>
-          <g font-size="15" font-weight="600">
-            <text x="60" y="158" fill="#8ff0cd">prediction</text>
-            <text x="204" y="224" fill="#f6e60b">control</text>
-            <text x="258" y="64" fill="#140e26">intervention</text>
-          </g>
-          <g font-size="13" fill="#b8aed3">
-            <text x="42" y="214">incomparable</text>
-            <text x="390" y="284" text-anchor="end">situations it must survive</text>
-            <text transform="translate(22 258) rotate(-90)">detail it must keep</text>
-          </g>
-        </svg>
-        <figcaption>Prediction and control are not steps on one ladder. Under the review’s stated conditions, intervention asks for more than either.</figcaption>
-      </figure>
-    </article>
-    <ul class="papers">
-      <li data-first>
-        <h3>Stabilizing Illumination Conditioning in SSM-Based Low-Light Image Enhancement with Bottleneck Prompt Sidecars</h3>
-        <p class="by"><b>Wei Chen Ng</b>, Qiyi Xie, Jian Ding Tan, Yan Kang Lee, Hakim Qaid Abdullah Abdulrab, Wei Hown Tee</p>
-        <p class="status">Preprint</p>
-        <p class="paperlinks"><a href="https://arxiv.org/abs/2610.22958">arXiv:2610.22958</a></p>
-      </li>
-      <li data-first>
-        <h3>Overcast-day coverage of conformal day-ahead photovoltaic power intervals: a weather-stratified evaluation of localized calibration and weather context on eight stations</h3>
-        <p class="by"><b>W. C. Ng</b>, Y. C. Lee, Y. K. Lee, Q. Xie, J. C. Kang, J. D. Tan</p>
-        <p class="status">Under review</p>
-      </li>
-      <li data-first>
-        <h3>Fitting the light without recovering the shape: a pre-registered field benchmark of physics-based inverse rendering</h3>
-        <p class="by"><b>Wei Chen Ng</b>, Qiyi Xie, Yan Kang Lee, Wei Hown Tee, Jian Ding Tan</p>
-        <p class="status">Under review</p>
-      </li>
-      <li>
-        <h3>PRIN: A Perceptual-Structural Retinex-Inspired Network for Low-Light Image Enhancement</h3>
-        <p class="by">Qiyi Xie, <b>Wei Chen Ng</b>, Ziyao Li, Yuning Wu, Huasen Wu, Tianshi Miao, Jian Ding Tan</p>
-        <p class="status">Under review</p>
-        <p class="paperlinks"><a href="https://arxiv.org/abs/2610.41338">arXiv:2610.41338</a></p>
-      </li>
-      <li>
-        <h3>When Should a Low-Light Pipeline Generate? Auditable Risk Control for Selective Generative Enhancement</h3>
-        <p class="by">Qiyi Xie, <b>Wei Chen Ng</b>, Suyang Xi, Xicheng Wang, Ziyao Li, Bohong Xu, Wenyi Liu, Jian Ding Tan</p>
-        <p class="status">Preprint</p>
-        <p class="paperlinks"><a href="https://arxiv.org/abs/2610.21335">arXiv:2610.21335</a></p>
-      </li>
-    </ul>
-  </div>
-</section>
-</main>
-
-<script src="../site.js"></script>
+<p>Redirecting to <a href="../#publications">Publications</a>…</p>
 </body>
 </html>
