@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wei Chen Ng | Deep learning and computer vision</title>
+<meta name="description" content="Wei Chen Ng, M.S. student at Xiamen University Malaysia. Research in deep learning and computer vision, with work on world models and causal representation learning.">
+<meta name="theme-color" content="#140e26">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23f6e60b' d='M0 0h32v22L22 32H0z'/%3E%3Cpath fill='none' stroke='%23140e26' stroke-width='3' d='M6 9l4 14 6-11 6 11 4-14'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Sometype+Mono:wght@400;600&family=Sora:wght@400;600&display=swap">
+<script>try{if(localStorage.theme==="light")document.documentElement.dataset.theme="light"}catch(e){}</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <canvas id="world" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="publications/">Publications</a>
+      <a href="experience/">Experience</a>
+      <a class="gh" href="https://github.com/WeiChenNg">GitHub</a>
+      <button id="theme" type="button" aria-label="Switch to light mode">
+        <svg class="sun" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M20.5 14.6A9 9 0 0 1 9.4 3.5a9 9 0 1 0 11.1 11.1z" fill="currentColor"/></svg>
+      </button>
+    </nav>
+    <div class="intro">
+      <div class="name">
+        <h1 data-text="Wei Chen Ng">Wei Chen Ng</h1>
+        <button class="avatar" id="avatar" type="button" aria-pressed="false" aria-label="White tiger cub wearing sunglasses. Lift the sunglasses.">
+          <img src="avatar/face.webp" width="560" height="560" alt="">
+          <img class="glasses" src="avatar/glasses.webp" width="560" height="560" alt="">
+          <img class="arm" src="avatar/arm.webp" width="560" height="560" alt="">
+          <img class="lifted" src="avatar/lifted.webp" width="560" height="560" alt="">
+        </button>
+      </div>
+    </div>
+  </div>
+  <p class="hint" id="hint">Click the surface to intervene: <b class="h">do(x)</b></p>
+</header>
+
+<main>
+<section id="about">
+  <div class="wrap">
+    <div class="about">
+      <div>
+        <h2>About</h2>
+        <p class="big">I am an M.S. student in Computer Science and Technology at the School of Computing and Data Science, Xiamen University Malaysia, where I also received my B.Eng. (Honours) in Artificial Intelligence in 2025.</p>
+        <p>My research is in deep learning and computer vision, and I have also worked on world models and causal representation learning. I am a member of the S.M.A.R.T. Nexus Center of Excellence.</p>
+      </div>
+      <dl>
+        <div><dt>Now</dt><dd>M.S. in Computer Science and Technology<br>Xiamen University Malaysia</dd></div>
+        <div><dt>Before</dt><dd>B.Eng. (Honours) in Artificial Intelligence, 2025<br>Xiamen University Malaysia</dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:mcs2509006@xmu.edu.my">mcs2509006@xmu.edu.my</a></dd></div>
+        <div><dt>GitHub</dt><dd><a href="https://github.com/WeiChenNg">github.com/WeiChenNg</a></dd></div>
+        <div><dt>ORCID</dt><dd><a href="https://orcid.org/0009-0003-7777-6341">0009-0003-7777-6341</a></dd></div>
+        <div><dt>Location</dt><dd>Malaysia</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+</main>
+
+<script src="site.js"></script>
+<script src="home.js"></script>
+</body>
+</html>
